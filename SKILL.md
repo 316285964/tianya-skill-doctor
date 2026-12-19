@@ -1,19 +1,14 @@
 ---
 name: tianya-skill-doctor
+slug: tianya-skill-doctor
 displayName: 天涯技能上架体检器
 displayName_en: Tianya Skill Doctor
 display_name: 天涯技能上架体检器
 display_name_en: Tianya Skill Doctor
-description: >-
-  你有成熟的 skill 苦于不会上架？让它过一遍体检——格式哪里建议补全、平台环境跑不跑得通、
-  文档和代码矛不矛盾，一句话的事。该补的它替你备好模板，你照着确认就行。
-description_zh: >-
-  技能上架前体检与资料准备：查 frontmatter/文件数/白名单/YAML 写法风险，模拟平台审核判定，
-  自动备好 LICENSE/CHANGELOG/README 模板。不做自动化发布，发布走网页指引。
-description_en: >-
-  Pre-publish health check for skills: frontmatter, file limits, whitelist,
-  YAML pitfalls, simulated platform review, and auto-prepared LICENSE/CHANGELOG/README
-  templates. Guides web publishing; never auto-publishes.
+description: 你有成熟的 skill 苦于不会上架？让它过一遍体检——格式哪里建议补全、平台环境跑不跑得通、文档和代码矛不矛盾，一句话的事。该补的它替你备好模板，你照着确认就行。
+summary: 上架前给 skill 做一次完整体检：frontmatter 与 YAML 格式、文件数与白名单、平台审核规则预演，自动备好 LICENSE/CHANGELOG/README 模板，并给发布步骤指引。
+description_zh: 技能上架前体检与资料准备：查 frontmatter/文件数/白名单/YAML 写法风险，模拟平台审核判定，自动备好 LICENSE/CHANGELOG/README 模板。不做自动化发布，发布走网页指引。
+description_en: Pre-publish health check for skills - frontmatter, file limits, whitelist, YAML pitfalls, simulated platform review, and auto-prepared LICENSE/CHANGELOG/README templates. Guides web publishing; never auto-publishes.
 version: 1.1.1
 tags: [技能上架, 体检, 预演, 资料准备, 发布指引]
 icon: 🩺
