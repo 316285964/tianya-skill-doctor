@@ -14,7 +14,7 @@ description_en: >-
   Pre-publish health check for skills: frontmatter, file limits, whitelist,
   YAML pitfalls, simulated platform review, and auto-prepared LICENSE/CHANGELOG/README
   templates. Guides web publishing; never auto-publishes.
-version: 1.1.0
+version: 1.1.1
 tags: [技能上架, 体检, 预演, 资料准备, 发布指引]
 icon: 🩺
 author: 天涯
@@ -22,8 +22,7 @@ license: MIT
 schema_version: "1.0"
 metadata:
   author: 天涯
-  version: 1.1.0
-author: "天涯"
+  version: 1.1.1
 examples_zh:
   - "帮我体检一下我那个 skill 能不能上架"
   - "这个 skill 上架前还要准备什么资料？"
